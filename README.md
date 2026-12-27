@@ -5,7 +5,7 @@
 ![Reward](https://make.fun/badge/boost-x-daily-20261227-2000/tatoolsobed/boost-x-daily-20261227-2000/reward.svg)
 
 Entry for the Make.Fun Boost X daily bounty of 2026-12-27:
-https://make.fun/bounty/boost-x-daily-20261227-2000
+[Boost X daily 2026-12-27 bounty](https://make.fun/bounty/boost-x-daily-20261227-2000)
 
 ## What it does
 
@@ -24,7 +24,7 @@ prints `main.ts: <message>` to stderr and exits with code 1.
 ## Referral
 
 Join Make.Fun with referral code `c2znqw98`:
-https://make.fun/?ref=c2znqw98
+[make.fun](https://make.fun/?ref=c2znqw98)
 
 ## License
 
